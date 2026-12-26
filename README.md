@@ -34,4 +34,4 @@ Lux Ferox brings François Mathieu’s work together across four fields:
 
 ## Links / Liens
 
-[Official website](https://www.luxferox.eu/) · [Zenodo community](https://zenodo.org/communities/lux-ferox-francois-mathieu/) · [SSRN paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6496020) · [Substack](https://francoismathieu.substack.com/) · [LinkedIn](https://www.linkedin.com/in/fran%C3%A7ois-mathieu-8352613a0/) · [Facebook](https://www.facebook.com/LuxFerox/)
+[Official website](https://www.luxferox.eu/) · [ORCID](https://orcid.org/0009-0008-9301-9793) · [Zenodo community](https://zenodo.org/communities/lux-ferox-francois-mathieu/) · [SSRN paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6496020) · [Substack](https://francoismathieu.substack.com/) · [LinkedIn](https://www.linkedin.com/in/fran%C3%A7ois-mathieu-8352613a0/) · [Facebook](https://www.facebook.com/LuxFerox/)
